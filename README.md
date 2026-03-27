@@ -2,7 +2,7 @@
 
 # 📅 SmartBooking
 
-### Убиваем посредников. Соединяем мастеров и клиентов напрямую.
+### Убираем посредников. Соединяем мастеров и клиентов напрямую.
 
 [![Electron](https://img.shields.io/badge/Electron-41-47848F?logo=electron&logoColor=white)](https://www.electronjs.org/)
 [![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev/)
